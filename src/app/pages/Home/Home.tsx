@@ -93,19 +93,17 @@ export const Home = () => {
 			`}</style>
 
 			{/* No extra top margin: page.tsx main has pt-16 to clear fixed nav */}
-			<section
-				className="flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6 lg:gap-8 min-h-[60vh] sm:min-h-[65vh] overflow-hidden min-w-0"
-			>
+			<section className="flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6 lg:gap-8 min-h-[60vh] sm:min-h-[65vh] overflow-hidden min-w-0">
 				{/* Left — Text */}
-				<div className="flex flex-col gap-2 sm:gap-4 md:gap-6 text-center sm:text-left min-w-0 flex-1 w-full">
-					<div className="flex flex-col gap-1 sm:gap-2 min-w-0">
-						<span className="hero-text text-2xl sm:text-2xl md:text-4xl lg:text-5xl xl:text-6xl text-[#c0c0c0] font-light tracking-wide">
+				<div className="flex flex-col  gap-2 sm:gap-4 md:gap-6 text-center sm:text-left min-w-0 flex-1 w-full">
+					<div className="flex flex-col gap-1 items-start sm:gap-2 min-w-0">
+						<span className="hero-text text-3xl sm:text-2xl md:text-4xl lg:text-5xl xl:text-6xl text-[#c0c0c0] font-light tracking-wide">
 							Hello, I&apos;m
 						</span>
-						<span className="hero-text shimmer-text text-3xl sm:text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-black leading-tight wrap-break-words min-w-0">
+						<span className="hero-text  shimmer-text text-4xl sm:text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-black leading-tight wrap-break-words min-w-0">
 							Harshit Yadav
 						</span>
-						<span className="hero-text text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl text-[var(--foreground)] font-medium">
+						<span className="hero-text text-3xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl text-[var(--foreground)] font-medium">
 							Web Designer
 						</span>
 					</div>
@@ -124,7 +122,7 @@ export const Home = () => {
 				<div className="profile-wrap shrink-0 w-28 h-36 sm:w-36 sm:h-48 md:w-44 md:h-56 lg:w-52 lg:h-64 xl:w-[min(20rem,38vw)] xl:h-[min(26rem,55vh)] max-w-[80vw] sm:max-w-none">
 					<div className="float-img w-full h-full">
 						<div className="profile-ring w-full h-full max-w-full max-h-full">
-							<div className="profile-inner relative w-full h-full max-w-full max-h-full aspect-[3/4]">
+							<div className="profile-inner  relative w-full h-full max-w-full max-h-full aspect-[3/4]">
 								<Image
 									src={profileImage}
 									alt="Harshit Yadav"

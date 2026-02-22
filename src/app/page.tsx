@@ -13,17 +13,17 @@ export default function Page() {
 			</header>
 
 			{/* pt-16 clears the fixed nav (~64px); gap-6 = spacing between sections only */}
-			<main className="flex flex-col w-full min-w-0 gap-6 px-4 md:px-8 lg:px-12 pt-16 pb-6">
+			<main className="flex flex-col w-full min-w-0 gap-6 px-4 md:px-8 lg:px-12 pt-10 pb-6">
 				<section id="home" className="w-full min-w-0 pt-20">
 					<Home />
 				</section>
-				<section id="about" className="w-full min-w-0">
+				<section id="about" className="w-full min-w-0  pt-18">
 					<About />
 				</section>
-				<section id="projects" className="w-full min-w-0">
+				<section id="projects" className="w-full min-w-0 pt-18">
 					<Projects />
 				</section>
-				<section id="contact" className="w-full min-w-0">
+				<section id="contact" className="w-full min-w-0 pt-18">
 					<Contact />
 				</section>
 			</main>

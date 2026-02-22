@@ -42,7 +42,7 @@ const Nav = () => {
 	};
 
 	return (
-		<nav className="w-[100dvw] bg-[var(--background)]/95 z-[10000] fixed top-0 left-0 right-0 backdrop-blur-2xl border-b border-gray-200/50 dark:border-gray-700/50">
+		<nav className="w-[100dvw]  z-[10000] fixed top-0 left-0 right-0 backdrop-blur-2xl border-b border-gray-200/50 dark:border-gray-700/50">
 			{/* Top Bar */}
 			<div className="flex justify-between items-center px-4 sm:px-6 md:px-10 lg:px-20 py-4">
 				{/* Logo */}
