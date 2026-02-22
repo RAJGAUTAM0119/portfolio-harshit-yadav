@@ -29,16 +29,16 @@ export const Projects = () => {
 	return (
 		<section
 			id="projects"
-			className="min-h-[80vh]  py-12 sm:py-16 md:py-20 flex flex-col"
+			className="min-h-0 py-4 md:py-6 flex flex-col"
 		>
-			<h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-gray-500 dark:text-gray-400 tracking-wide mb-2">
+			<h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-gray-500 dark:text-gray-400 tracking-wide mb-1">
 				Projects
 			</h2>
-			<p className="text-lg sm:text-xl text-foreground mb-8 sm:mb-10 max-w-2xl">
+			<p className="text-lg sm:text-xl text-foreground mb-4 sm:mb-6 max-w-2xl">
 				Some of my recent work — websites, tools, and side projects.
 			</p>
 
-			<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 w-full">
+			<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 w-full">
 				{projects.map((project, i) => (
 					<a
 						key={i}

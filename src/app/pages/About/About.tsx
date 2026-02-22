@@ -12,9 +12,9 @@ export const About = () => {
 	return (
 		<section
 			id="about"
-			className="min-h-[80vh] py-12 sm:py-16 md:py-20 flex flex-col justify-center"
+			className="min-h-0 py-4 md:py-6 flex flex-col justify-center"
 		>
-			<div className="flex flex-col gap-6 sm:gap-8 md:gap-10 max-w-4xl">
+			<div className="flex flex-col gap-3 sm:gap-4 md:gap-6 max-w-4xl">
 				<h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-gray-500 dark:text-gray-400 tracking-wide">
 					About Me
 				</h2>

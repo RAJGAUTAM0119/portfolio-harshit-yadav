@@ -7,40 +7,23 @@ import { Projects } from "./pages/Projects/Projects";
 
 export default function Page() {
 	return (
-		<div className="flex flex-col min-h-screen w-full">
-			{/* Sticky Nav */}
+		<div className="flex flex-col min-h-screen w-full overflow-x-hidden">
 			<header className="top-0 z-50 w-full">
 				<Nav />
 			</header>
 
-			{/* Main content */}
-			<main className="flex flex-col w-full">
-				{/* Each section gets responsive horizontal padding and max-width centering */}
-				<section
-					id="home"
-					className="w-full px-4 sm:px-6 md:px-10 lg:px-20 xl:px-32 py-8 sm:py-12"
-				>
+			{/* pt-16 clears the fixed nav (~64px); gap-6 = spacing between sections only */}
+			<main className="flex flex-col w-full min-w-0 gap-6 px-4 md:px-8 lg:px-12 pt-16 pb-6">
+				<section id="home" className="w-full min-w-0 pt-20">
 					<Home />
 				</section>
-
-				<section
-					id="about"
-					className=" w-full px-4 sm:px-6 md:px-10 lg:px-20 xl:px-32 py-8 sm:py-12"
-				>
+				<section id="about" className="w-full min-w-0">
 					<About />
 				</section>
-
-				<section
-					id="projects"
-					className=" w-full px-4 sm:px-6 md:px-10 lg:px-20 xl:px-32 py-8 sm:py-12"
-				>
+				<section id="projects" className="w-full min-w-0">
 					<Projects />
 				</section>
-
-				<section
-					id="contact"
-					className=" w-full px-4 sm:px-6 md:px-10 lg:px-20 xl:px-32 py-8 sm:py-12"
-				>
+				<section id="contact" className="w-full min-w-0">
 					<Contact />
 				</section>
 			</main>
